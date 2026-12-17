@@ -25,6 +25,8 @@ from gqproxy.engine.geo import to_angle  # noqa: E402
 from gqproxy.engine.travel import TravelTable  # noqa: E402
 
 CACHE = ROOT / "stations" / "inventory.json"
+# A snapshot is checked in so the locator benchmark and its test run on a fresh clone.
+FIXTURE = ROOT / "tests" / "fixtures" / "inventory.json"
 
 
 def timed(fn, *args):
@@ -34,7 +36,8 @@ def timed(fn, *args):
 
 
 def load_stations() -> np.ndarray:
-    data = json.loads(CACHE.read_text(encoding="utf-8"))
+    path = CACHE if CACHE.exists() else FIXTURE
+    data = json.loads(path.read_text(encoding="utf-8"))
     rows = data.get("channels") or data.get("stations") or data
     out = []
     for row in (rows.values() if isinstance(rows, dict) else rows):
