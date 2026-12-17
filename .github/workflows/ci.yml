@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Build native accelerators
+        run: python tools/build_native.py
+
+      - name: Run offline test suite
+        shell: bash
+        run: |
+          set -euo pipefail
+          for t in tests/test_*.py; do
+            # These two scripts are live-network harnesses, not offline tests.
+            case "$t" in
+              tests/test_failover_live.py|tests/test_ingest.py) continue ;;
+            esac
+            echo "::group::$t"
+            python "$t"
+            echo "::endgroup::"
+          done
+
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build runtime image
+        run: docker build -t gqproxy:ci .
+
+      - name: Validate compose file
+        run: docker compose config --quiet
