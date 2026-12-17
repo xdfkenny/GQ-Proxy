@@ -1,0 +1,6 @@
+{
+ "kind": "seedlink",
+ "host": "finseis.seismo.helsinki.fi:18000",
+ "station": "HE.NIF",
+ "live_stations": 28
+}

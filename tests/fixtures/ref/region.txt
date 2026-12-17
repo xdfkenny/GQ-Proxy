@@ -1,0 +1,79 @@
+Picked up JAVA_TOOL_OPTIONS: 
+REG 10.4600000000 -66.8600000000 | Miranda, Venezuela | Miranda, Venezuela | 10.0000000000 | 0.00000000000
+REG 8.50000000000 -66.5000000000 | Guarico, Venezuela | Guarico, Venezuela | 10.0000000000 | 0.00000000000
+REG 12.5000000000 -70.0000000000 | Aruba, The Netherlands | Aruba, The Netherlands | 10.0000000000 | 0.00000000000
+REG 10.9000000000 -63.9000000000 | near the coast of Venezuela | near the coast of Venezuela | 10.0000000000 | 0.00000000000
+REG 7.10000000000 -73.1000000000 | northern Colombia | northern Colombia | 10.0000000000 | 0.00000000000
+REG -0.180000000000 -78.4700000000 | Ecuador | Ecuador | 10.0000000000 | 0.00000000000
+REG -33.4500000000 -70.6600000000 | Region Metropolitana, Chile | Region Metropolitana, Chile | 10.0000000000 | 0.00000000000
+REG 35.6800000000 139.690000000 | Tokyo, Japan | Tokyo, Japan | 10.0000000000 | 0.00000000000
+REG 43.0600000000 141.350000000 | Hokkaido, Japan region | Hokkaido, Japan region | 10.0000000000 | 0.00000000000
+REG 26.2100000000 127.680000000 | Ryukyu Islands, Japan | Ryukyu Islands, Japan | 10.0000000000 | 0.00000000000
+REG -41.2900000000 174.780000000 | Wellington City, New Zealand | Wellington City, New Zealand | 10.0000000000 | 0.00000000000
+REG -36.8500000000 174.760000000 | Auckland, New Zealand | Auckland, New Zealand | 10.0000000000 | 0.00000000000
+REG 41.9000000000 -87.6500000000 | Illinois | Illinois | 10.0000000000 | 0.00000000000
+REG 34.0500000000 -118.250000000 | Greater Los Angeles area, California | Greater Los Angeles area, California | 10.0000000000 | 0.00000000000
+REG 61.2000000000 -149.900000000 | Southern Alaska | Southern Alaska | 10.0000000000 | 0.00000000000
+REG 21.3000000000 -157.850000000 | Hawaiian Islands region | Hawaiian Islands region | 10.0000000000 | 0.00000000000
+REG 40.7000000000 -74.0000000000 | New York | New York | 10.0113571305 | 0.00000000000
+REG 45.4600000000 9.19000000000 | Provincia di Milano, Italy | Provincia di Milano, Italy | 10.0000000000 | 0.00000000000
+REG 41.9000000000 12.5000000000 | Provincia di Roma, Italy | Provincia di Roma, Italy | 10.0000000000 | 0.00000000000
+REG 52.5200000000 13.4000000000 | Germany | Germany | 10.0000000000 | 0.00000000000
+REG 51.5000000000 -0.120000000000 | England, United Kingdom | England, United Kingdom | 10.0000000000 | 0.00000000000
+REG -33.8700000000 151.200000000 | near the southeast coast of Australia | near the southeast coast of Australia | 10.0000000000 | 0.00000000000
+REG -8.50000000000 115.200000000 | Bali region, Indonesia | Bali region, Indonesia | 10.0000000000 | 0.00000000000
+REG 14.6000000000 121.000000000 | Luzon, Philippines | Luzon, Philippines | 10.0000000000 | 0.00000000000
+REG 25.0300000000 121.560000000 | Taiwan | Taiwan | 10.0000000000 | 0.00000000000
+REG 23.7000000000 90.4000000000 | Bangladesh | Bangladesh | 10.0000000000 | 0.00000000000
+REG 28.6000000000 77.2000000000 | Haryana-Delhi-Uttar Pradesh region, India | Haryana-Delhi-Uttar Pradesh region, India | 10.0000000000 | 0.00000000000
+REG 55.7500000000 37.6000000000 | western Russia | western Russia | 10.0000000000 | 0.00000000000
+REG -1.29000000000 36.8000000000 | Kenya | Kenya | 10.0000000000 | 0.00000000000
+REG -26.2000000000 28.0500000000 | South Africa | South Africa | 10.0000000000 | 0.00000000000
+REG -15.8000000000 -47.9000000000 | Goias - Distrito Federal region, Brazil | Goias - Distrito Federal region, Brazil | 10.0000000000 | 0.00000000000
+REG 4.60000000000 -74.1000000000 | Colombia | Colombia | 10.0000000000 | 0.00000000000
+REG -12.0500000000 -77.0500000000 | near the coast of central Peru | near the coast of central Peru | 10.0000000000 | 0.00000000000
+REG -34.6000000000 -58.4000000000 | Distrito Federal, Argentina | Distrito Federal, Argentina | 10.0000000000 | 0.00000000000
+REG 19.4300000000 -99.1300000000 | Distrito Federal, Mexico | Distrito Federal, Mexico | 10.0000000000 | 0.00000000000
+REG -0.180000000000 120.100000000 | Minahasa, Sulawesi, Indonesia | Minahasa, Sulawesi, Indonesia | 13.8117064751 | 0.00000000000
+REG -2.50000000000 140.000000000 | near the north coast of Papua, Indonesia | near the north coast of Papua, Indonesia | 10.0000000000 | 0.00000000000
+REG -7.20000000000 107.900000000 | Java, Indonesia | Java, Indonesia | 10.0000000000 | 0.00000000000
+REG 5.60000000000 95.3000000000 | northern Sumatra, Indonesia | northern Sumatra, Indonesia | 10.0545441195 | 0.00000000000
+REG 27.7000000000 85.3000000000 | Nepal | Nepal | 10.0000000000 | 0.00000000000
+REG 34.5000000000 69.2000000000 | central Afghanistan | central Afghanistan | 10.0000000000 | 0.00000000000
+REG 36.2000000000 59.3000000000 | Turkmenistan-Iran border region | Turkmenistan-Iran border region | 10.0000000000 | 0.00000000000
+REG 33.3000000000 44.4000000000 | Iraq | Iraq | 10.0000000000 | 0.00000000000
+REG 32.0000000000 20.1000000000 | near the coast of Libya | near the coast of Libya | 10.0000000000 | 0.00000000000
+REG 31.2000000000 29.9000000000 | Egypt | Egypt | 10.0000000000 | 0.00000000000
+REG 9.10000000000 7.40000000000 | Nigeria | Nigeria | 10.0000000000 | 0.00000000000
+REG -1.00000000000 36.8000000000 | Kenya | Kenya | 10.0000000000 | 0.00000000000
+REG -8.80000000000 13.2000000000 | Angola | Angola | 10.0405106740 | 0.00000000000
+REG 14.9000000000 -23.5000000000 | North Atlantic Ocean | North Atlantic Ocean | 10.1563957611 | 0.00000000000
+REG 37.7700000000 -122.420000000 | San Francisco Bay area, California | San Francisco Bay area, California | 10.0000000000 | 0.00000000000
+REG 47.6000000000 -122.330000000 | Seattle-Tacoma urban area, Washington | Seattle-Tacoma urban area, Washington | 10.0000000000 | 0.00000000000
+REG 39.7400000000 -104.990000000 | Denver urban area, Colorado | Denver urban area, Colorado | 10.0000000000 | 0.00000000000
+REG 29.7600000000 -95.3700000000 | central Texas | central Texas | 10.0000000000 | 0.00000000000
+REG 25.7700000000 -80.1900000000 | Florida Peninsula | Florida Peninsula | 10.1798396738 | 0.00000000000
+REG 64.2000000000 -149.900000000 | Central Alaska | Central Alaska | 10.0000000000 | 0.00000000000
+REG 0.00000000000 -140.000000000 | South Pacific Ocean | South Pacific Ocean | 886.913960307 | 0.00000000000
+REG -30.0000000000 -150.000000000 | South Pacific Ocean | South Pacific Ocean | 611.148610246 | 0.00000000000
+REG 15.0000000000 -30.0000000000 | North Atlantic Ocean | North Atlantic Ocean | 545.289586865 | 0.00000000000
+REG 45.0000000000 165.000000000 | south of the Aleutian Islands | south of the Aleutian Islands | 895.162122387 | 0.00000000000
+REG -60.0000000000 160.000000000 | Macquarie Island region | Macquarie Island region | 587.858025637 | 0.00000000000
+REG 70.0000000000 -10.0000000000 | Jan Mayen Island region | Jan Mayen Island region | 96.9783440655 | 0.00000000000
+REG 80.0000000000 60.0000000000 | Franz Josef Land, Russia | Franz Josef Land, Russia | 10.1144909061 | 0.00000000000
+REG -80.0000000000 60.0000000000 | Antarctica | Antarctica | 10.0000000000 | 0.00000000000
+REG 35.0000000000 32.4000000000 | Cyprus region | Cyprus region | 10.0000000000 | 0.00000000000
+REG 31.5000000000 35.4000000000 | Dead Sea region | Dead Sea region | 10.0000000000 | 0.00000000000
+REG 12.0000000000 8.50000000000 | Nigeria | Nigeria | 10.0000000000 | 0.00000000000
+REG 50.1000000000 8.70000000000 | Germany | Germany | 10.0000000000 | 0.00000000000
+REG 48.9000000000 2.35000000000 | France | France | 10.0000000000 | 0.00000000000
+REG -41.5000000000 173.000000000 | Tasman District, New Zealand | Tasman District, New Zealand | 10.0000000000 | 0.00000000000
+REG -44.0000000000 171.000000000 | Timaru District, New Zealand | Timaru District, New Zealand | 10.0000000000 | 0.00000000000
+REG 43.8000000000 142.400000000 | Hokkaido, Japan region | Hokkaido, Japan region | 10.0000000000 | 0.00000000000
+REG 26.6000000000 128.000000000 | Ryukyu Islands, Japan | Ryukyu Islands, Japan | 10.0000000000 | 0.00000000000
+REG 33.8000000000 132.800000000 | Ehime, Japan | Ehime, Japan | 10.0000000000 | 0.00000000000
+REG 68.9000000000 33.1000000000 | northwestern Russia | northwestern Russia | 10.0000000000 | 0.00000000000
+REG 55.8000000000 49.1000000000 | western Russia | western Russia | 10.0000000000 | 0.00000000000
+REG 56.0000000000 92.9000000000 | southwestern Siberia, Russia | southwestern Siberia, Russia | 10.0000000000 | 0.00000000000
+REG -6.90000000000 107.600000000 | Java, Indonesia | Java, Indonesia | 10.0000000000 | 0.00000000000
+REG 3.10000000000 101.700000000 | Malay Peninsula, Malaysia | Malay Peninsula, Malaysia | 10.0000000000 | 0.00000000000

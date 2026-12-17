@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime data, credentials and logs (checked-in fixtures are explicit exceptions)
+/data/*
+!/data/geo_cache.npz
+!/data/travel_table.dat
+/stations/
+/tmp/*
+/_downloads/
+/legacy/
+/.playwright-mcp/
+/e3ws/models/
+/e3ws/functions/
+/deploy/
+/gqproxy/_native/
+/tools/_dl/
+/tools/_insp/
+/tools/gqjava/
+/tests/reference/
+*.log
+*.zip
+
+# Local screenshots
+/*.png
+
+# Environment files
+.env
+.env.*

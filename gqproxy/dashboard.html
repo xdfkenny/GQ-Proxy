@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>GQ-Proxy — estado</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { font: 14px/1.45 Segoe UI, sans-serif; margin: 0; background: #101418; color: #d6dde5 }
+header { padding: 14px 20px; background: #171c22; border-bottom: 1px solid #2a323b; display: flex; gap: 18px; align-items: baseline }
+h1 { font-size: 18px; margin: 0 } .muted { color: #7d8b99; font-size: 12px }
+main { padding: 16px 20px; display: grid; gap: 14px }
+section { background: #171c22; border: 1px solid #2a323b; border-radius: 8px; padding: 10px 14px }
+h2 { font-size: 14px; margin: 2px 0 8px; color: #9fb4c7 }
+table { border-collapse: collapse; width: 100%; font-size: 12.5px }
+td, th { padding: 3px 8px; text-align: left; border-bottom: 1px solid #222a33 }
+th { color: #7d8b99; font-weight: 600 }
+.ok { color: #71d58a } .bad { color: #e07a7a } .warn { color: #e3c46a }
+.quake { padding: 6px 8px; border-left: 3px solid #e07a7a; margin: 4px 0; background: #1c232b }
+.up { border-left-color: #6aa9e0 }
+</style></head><body>
+<header><h1>GQ-Proxy</h1><span class="muted">uptime <span id="uptime">…</span> s · memoria <span id="mem">…</span> · detector <span id="det">…</span></span>
+<span class="muted">estaciones <b id="sta">…</b> (<span id="stadata">…</span> con datos)</span></header>
+<main>
+<section><h2>Terremotos en curso</h2><div id="quakes" class="muted">sin datos todavía</div>
+<h2>Archivo reciente</h2><div id="arch" class="muted">—</div></section>
+<section><h2>Fuentes de datos</h2><table><thead><tr><th>Fuente</th><th>Estado</th><th>Canales</th><th>Registros/s</th><th>Total</th><th>Datos</th><th>Detalle</th></tr></thead><tbody id="srcs"></tbody></table>
+<p class="muted" id="dropped"></p></section>
+<section><h2>Motor</h2><p class="muted" id="eng"></p></section>
+</main>
+<script>
+async function refresh() {
+  try {
+    const r = await fetch("/api/status"); const s = await r.json();
+    uptime.textContent = s.uptime_s; mem.textContent = s.memory_mb.resident + "/" + s.memory_mb.committed + " MB";
+    det.textContent = s.detector ? "compilado" : "numpy";
+    sta.textContent = s.stations; stadata.textContent = s.stations_with_data;
+    const rows = s.sources.map(x => `<tr><td>${x.name}</td>` +
+      `<td class="${x.status === "running" ? "ok" : x.status === "empty" ? "muted" : "warn"}">${x.status}</td>` +
+      `<td>${x.streams}</td><td>${x.rate}</td><td>${x.records}</td><td>${x.last_record_ms ? Math.round((s.time_ms - x.last_record_ms) / 1000) + " s" : "—"}</td>` +
+      `<td class="muted">${x.detail || ""}</td></tr>`).join("");
+    srcs.innerHTML = rows;
+    dropped.textContent = Object.keys(s.ingest_dropped || {}).length ? "descartados: " + JSON.stringify(s.ingest_dropped) : "";
+    eng.textContent = JSON.stringify(s.engine);
+    const q = (s.earthquakes || []).map(x =>
+      `<div class="quake ${x.source === "upstream" ? "up" : ""}">M${(+x.magnitude).toFixed(1)} · ${(+x.depth).toFixed(0)} km · ${(+x.lat).toFixed(2)}, ${(+x.lon).toFixed(2)} · ${x.region || "?"} · ${x.source} · revisión ${x.revision}</div>`);
+    quakes.innerHTML = q.length ? q.join("") : "sin terremotos en curso";
+    const a = (s.archived || []).slice(0, 8).map(x =>
+      `<div class="quake ${x.source === "upstream" ? "up" : ""}">M${(+x.magnitude).toFixed(1)} · ${(+x.depth).toFixed(0)} km · ${x.region || "?"} · ${new Date(x.origin).toLocaleTimeString()}</div>`);
+    arch.innerHTML = a.length ? a.join("") : "—";
+  } catch (e) { /* ignore */ }
+}
+refresh(); setInterval(refresh, 1000);
+</script></body></html>

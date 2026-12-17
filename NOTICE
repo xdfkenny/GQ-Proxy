@@ -1,0 +1,45 @@
+# Third-party notices and attribution
+
+GQ-Proxy is an independent Python reimplementation of parts of the GlobalQuake
+seismic monitoring stack and speaks GlobalQuake's wire protocols.
+
+- **GlobalQuake** by xspanger3770 and contributors — MIT License,
+  https://github.com/xspanger3770/GlobalQuake. The detection engine, travel-time
+  tables and region polygon cache in this repository are ports or derived data
+  from GlobalQuake 0.11.x. The MIT licence text and copyright notice apply to
+  those derived portions as well.
+- **E3WS** single-station models — Lara et al. (2023), doi:10.1029/2023JB026575;
+  the sidecar downloads the models from their upstream release rather than
+  redistributing them here.
+- **Seismic data** comes from public SeedLink/FDSN services and Raspberry Shake's
+  CAPS service. Raspberry Shake's terms of service restrict redistribution of
+  their real-time streams; this proxy consumes them locally for display and
+  detection only. Review each source's terms before exposing or redistributing
+  its data.
+
+The MIT License in `LICENSE` covers the original code in this repository. The
+GlobalQuake MIT notice is reproduced below as required:
+
+```
+MIT License
+
+Copyright (c) 2023 xspanger3770
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

@@ -1,0 +1,4 @@
+{
+ "kind": "fdsn",
+ "url": "https://service.iris.edu/fdsnws/dataselect/1/query?net=HV&sta=OBL&cha=HHZ&loc=--&start=2026-11-23T00:53:55&end=2026-11-23T00:55:55"
+}

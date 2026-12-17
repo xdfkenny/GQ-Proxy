@@ -1,0 +1,438 @@
+{
+  "listen": {
+    "host": "0.0.0.0",
+    "port": 38000
+  },
+  "http": {
+    "host": "0.0.0.0",
+    "port": 8720
+  },
+  "upstream": {
+    "host": "server.globalquake.net",
+    "port": 38000,
+    "enabled": true
+  },
+  "engine": {
+    "log_seconds": 92,
+    "store_minutes": 5,
+    "threads": 4,
+    "max_archived": 2000
+  },
+  "inventory": {
+    "refresh_hours": 24,
+    "sources": [
+      {
+        "url": "https://data.raspberryshake.org/fdsnws/station/1/",
+        "networks": [
+          "AM"
+        ]
+      },
+      {
+        "url": "https://service.iris.edu/fdsnws/station/1/"
+      },
+      {
+        "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/"
+      },
+      {
+        "url": "https://ws.resif.fr/fdsnws/station/1/"
+      },
+      {
+        "url": "https://www.orfeus-eu.org/fdsnws/station/1/"
+      },
+      {
+        "url": "https://eida.bgr.de/fdsnws/station/1/"
+      },
+      {
+        "url": "http://eida.gein.noa.gr/fdsnws/station/1/"
+      },
+      {
+        "url": "https://erde.geophysik.uni-muenchen.de/fdsnws/station/1/",
+        "networks": [
+          "BW"
+        ]
+      },
+      {
+        "url": "https://service.geonet.org.nz/fdsnws/station/1/",
+        "networks": [
+          "NZ"
+        ]
+      },
+      {
+        "url": "https://auspass.edu.au/fdsnws/station/1/",
+        "networks": [
+          "S1",
+          "M8",
+          "7A",
+          "7B",
+          "7C",
+          "OA",
+          "7G",
+          "7W"
+        ]
+      },
+      {
+        "url": "http://rtserve.beg.utexas.edu/fdsnws/station/1/",
+        "networks": [
+          "TX",
+          "4O",
+          "4T"
+        ]
+      },
+      {
+        "url": "https://eida.ethz.ch/fdsnws/station/1/",
+        "networks": [
+          "CH",
+          "S",
+          "G2",
+          "8D",
+          "1I",
+          "9S",
+          "5A",
+          "C2"
+        ]
+      },
+      {
+        "url": "https://ws.icgc.cat/fdsnws/station/1/",
+        "networks": [
+          "CA",
+          "EB"
+        ]
+      },
+      {
+        "url": "https://eida-sc3.infp.ro/fdsnws/station/1/",
+        "networks": [
+          "RO"
+        ]
+      },
+      {
+        "url": "https://webservices.ingv.it/fdsnws/station/1/",
+        "networks": [
+          "OT",
+          "IY",
+          "OX",
+          "IX",
+          "GU",
+          "IV",
+          "MN"
+        ]
+      },
+      {
+        "url": "http://fdsn.potres.hr/fdsnws/station/1/",
+        "networks": [
+          "CR",
+          "HU",
+          "ME",
+          "NN"
+        ]
+      },
+      {
+        "url": "http://rsbr.iag.usp.br/fdsnws/station/1/",
+        "networks": [
+          "NB",
+          "BL",
+          "ON",
+          "BR"
+        ]
+      },
+      {
+        "url": "http://seisrequest.iag.usp.br/fdsnws/station/1/",
+        "networks": [
+          "NB",
+          "BL",
+          "ON",
+          "BR"
+        ]
+      },
+      {
+        "url": "https://eida.koeri.boun.edu.tr/fdsnws/station/1/",
+        "networks": [
+          "KO",
+          "TU"
+        ]
+      },
+      {
+        "url": "https://eida.bgs.ac.uk/fdsnws/station/1/",
+        "networks": [
+          "GB"
+        ]
+      },
+      {
+        "url": "https://eida.geo.uib.no/fdsnws/station/1/",
+        "networks": [
+          "NS",
+          "NO"
+        ]
+      },
+      {
+        "url": "https://fdsnws.sismologia.ign.es/fdsnws/station/1/",
+        "networks": [
+          "ES",
+          "PM"
+        ]
+      },
+      {
+        "url": "https://ayiti.unice.fr/ayiti-seismes/fdsnws/station/1/",
+        "networks": [
+          "HY"
+        ]
+      }
+    ]
+  },
+  "seedlink": [
+    {
+      "name": "RaspberryShake",
+      "host": "data.raspberryshake.org",
+      "port": 18000,
+      "enabled": false
+    },
+    {
+      "name": "GEOfon / GFZ",
+      "host": "geofon.gfz-potsdam.de",
+      "port": 18000
+    },
+    {
+      "name": "IRIS / EarthScope DMC",
+      "host": "rtserve.earthscope.org",
+      "port": 18000
+    },
+    {
+      "name": "ORFEUS (Europe)",
+      "host": "eida.orfeus-eu.org",
+      "port": 18000
+    },
+    {
+      "name": "IPGP (France)",
+      "host": "rtserver.ipgp.fr",
+      "port": 18000
+    },
+    {
+      "name": "Croatia (Zagreb)",
+      "host": "fdsn.potres.hr",
+      "port": 18000
+    },
+    {
+      "name": "RESIF (France)",
+      "host": "rtserve.resif.fr",
+      "port": 18000
+    },
+    {
+      "name": "INGV (Italy)",
+      "host": "eida.ingv.it",
+      "port": 18000
+    },
+    {
+      "name": "BGR (Germany)",
+      "host": "eida.bgr.de",
+      "port": 18000
+    },
+    {
+      "name": "NRCAN (Canada)",
+      "host": "earthquakescanada.nrcan.gc.ca",
+      "port": 18000
+    },
+    {
+      "name": "Geoscience Australia",
+      "host": "seis-pub.ga.gov.au",
+      "port": 18000
+    },
+    {
+      "name": "GEONET (New Zealand)",
+      "host": "link.geonet.org.nz",
+      "port": 18000
+    },
+    {
+      "name": "AusPass (Australia)",
+      "host": "auspass.edu.au",
+      "port": 18000
+    },
+    {
+      "name": "OGS (Italy)",
+      "host": "nam.ogs.it",
+      "port": 18000
+    },
+    {
+      "name": "UNITS (Italy)",
+      "host": "rtweb.units.it",
+      "port": 18000
+    },
+    {
+      "name": "Helsinki (Finland)",
+      "host": "finseis.seismo.helsinki.fi",
+      "port": 18000
+    },
+    {
+      "name": "PLSN / IGF (Poland)",
+      "host": "hudson.igf.edu.pl",
+      "port": 18000
+    },
+    {
+      "name": "SNAC NOA (Greece)",
+      "host": "snac.gein.noa.gr",
+      "port": 18000
+    },
+    {
+      "name": "NOA Seismo-Lab (Greece)",
+      "host": "seismolab.gein.noa.gr",
+      "port": 18000
+    },
+    {
+      "name": "ICGC (Catalonia)",
+      "host": "ws.icgc.cat",
+      "port": 18000
+    },
+    {
+      "name": "OBSEBRE (Spain)",
+      "host": "obsebre.es",
+      "port": 18000
+    },
+    {
+      "name": "TexNet (Texas)",
+      "host": "rtserve.beg.utexas.edu",
+      "port": 18000
+    },
+    {
+      "name": "Oklahoma University",
+      "host": "rtserve.ou.edu",
+      "port": 18000
+    },
+    {
+      "name": "SCSN-USC",
+      "host": "eeyore.seis.sc.edu",
+      "port": 6382
+    },
+    {
+      "name": "RSIS (Brazil)",
+      "host": "rsis1.on.br",
+      "port": 18000
+    },
+    {
+      "name": "USP Sao Paulo (Brazil)",
+      "host": "seisrequest.iag.usp.br",
+      "port": 18000
+    },
+    {
+      "name": "UFRN (Brazil)",
+      "host": "sislink.geofisica.ufrn.br",
+      "port": 18000
+    },
+    {
+      "name": "Red Sismica Puerto Rico",
+      "host": "161.35.236.45",
+      "port": 18000
+    },
+    {
+      "name": "Red Sismica Baru",
+      "host": "helis.redsismicabaru.com",
+      "port": 18000
+    },
+    {
+      "name": "Haiti",
+      "host": "ayiti.unice.fr",
+      "port": 18000
+    },
+    {
+      "name": "CISMID (Peru)",
+      "host": "www.cismid.uni.edu.pe",
+      "port": 18000
+    },
+    {
+      "name": "Seisme IRD (New Caledonia)",
+      "host": "rtserve.ird.nc",
+      "port": 18000
+    },
+    {
+      "name": "UNIV-AG (Martinique)",
+      "host": "seedsrv0.ovmp.martinique.univ-ag.fr",
+      "port": 18000
+    },
+    {
+      "name": "Thai Meteorological Dept",
+      "host": "119.46.126.38",
+      "port": 18000
+    },
+    {
+      "name": "ENS (France)",
+      "host": "ephesite.ens.fr",
+      "port": 18000
+    },
+    {
+      "name": "LMU (Germany)",
+      "host": "erde.geophysik.uni-muenchen.de",
+      "port": 18000
+    },
+    {
+      "name": "GSRAS (Russia)",
+      "host": "89.22.182.133",
+      "port": 18000
+    },
+    {
+      "name": "IFZ (Russia)",
+      "host": "data.ifz.ru",
+      "port": 18000
+    },
+    {
+      "name": "ISNET UNINA (Italy)",
+      "host": "185.15.171.86",
+      "port": 18000
+    },
+    {
+      "name": "NIGGG (Bulgaria)",
+      "host": "195.96.231.100",
+      "port": 18000
+    },
+    {
+      "name": "SANET (Slovakia)",
+      "host": "147.213.113.73",
+      "port": 18000
+    },
+    {
+      "name": "IRIS Jamaseis",
+      "host": "jamaseis.iris.edu",
+      "port": 18000
+    },
+    {
+      "name": "Staneo (France)",
+      "host": "vibrato.staneo.fr",
+      "port": 18000
+    },
+    {
+      "name": "Unical (Italy)",
+      "host": "www.sismocal.org",
+      "port": 18000
+    },
+    {
+      "name": "OTRIONS (Italy)",
+      "host": "otrions.uniba.it",
+      "port": 18000
+    },
+    {
+      "name": "Evora (Portugal)",
+      "host": "clv-cge.uevora.pt",
+      "port": 18000
+    },
+    {
+      "name": "UPR Puerto Rico",
+      "host": "worm.uprm.edu",
+      "port": 18000
+    },
+    {
+      "name": "SED ETH Zurich",
+      "host": "seedlink.ethz.ch",
+      "port": 18000
+    }
+  ],
+  "raspberryshake": {
+    "enabled": true,
+    "url": "wss://data.raspberryshake.org/caps/",
+    "streams_per_connection": 1500
+  },
+  "monitors": {
+    "records_per_station": 12
+  },
+  "phone": {
+    "host": "0.0.0.0"
+  },
+  "discovery": {
+    "host": null
+  }
+}

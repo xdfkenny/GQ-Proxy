@@ -1,0 +1,4 @@
+{
+ "kind": "fdsn",
+ "url": "https://ws.resif.fr/fdsnws/dataselect/1/query?net=FR&sta=STR&cha=HHZ&loc=&start=2026-11-23T00:47:50&end=2026-11-23T00:49:50"
+}

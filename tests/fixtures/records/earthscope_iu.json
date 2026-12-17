@@ -1,0 +1,4 @@
+{
+ "kind": "fdsn",
+ "url": "https://service.iris.edu/fdsnws/dataselect/1/query?net=IU&sta=ANMO&cha=BHZ&loc=00&start=2026-11-23T00:53:54&end=2026-11-23T00:55:54"
+}
